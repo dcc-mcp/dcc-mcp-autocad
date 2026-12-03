@@ -38,7 +38,8 @@ Two interchangeable transports implement one contract:
 | `accoreconsole` | `accoreconsole.exe` (headless) | batch edit, plot |
 
 The bridge negotiates the richest available transport at runtime and reports the
-resulting capability set.
+resulting capability set. These are transport capability labels, not a list of
+typed tools: the bundled `autocad-drawings` Skill currently has no plot tool.
 
 ## Capability degradation
 
