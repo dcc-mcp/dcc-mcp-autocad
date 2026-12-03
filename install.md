@@ -58,9 +58,11 @@ With `--transport accoreconsole` (or when COM is unavailable) the report sets
 - no window handle
 - no interactive selection
 
-Batch operations — open, edit layers and entities, save, plot — remain fully
-available. This is the intended mode for DWG batch processing and for
-portable installs.
+The transport reports batch editing and plotting as capabilities. The bundled
+typed Skill exposes drawing creation and inspection, layer management, and
+entity editing, but no plot tool. This mode supports the exposed DWG batch
+operations on portable installs; a reported capability does not by itself
+make a corresponding typed tool available.
 
 ## Host compatibility
 
