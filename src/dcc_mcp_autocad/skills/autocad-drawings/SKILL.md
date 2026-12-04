@@ -6,7 +6,7 @@ description: >-
   layer management, entity authoring, and drawing inspection workflows. Do not
   use for driving the interactive AutoCAD GUI.
 license: MIT
-compatibility: "Python 3.9+; AutoCAD 2021+ (ObjectARX 24.x/25.x); dcc-mcp-core >=0.20.36"
+compatibility: "Python 3.9+; AutoCAD 2021+ (ObjectARX 24.x/25.x); dcc-mcp-core >=0.22.2"
 allowed-tools: "python"
 metadata:
   dcc-mcp:
