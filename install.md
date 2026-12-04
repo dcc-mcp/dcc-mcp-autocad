@@ -1,4 +1,18 @@
-# Installing dcc-mcp-autocad
+# Host-side supplement for dcc-mcp-autocad
+
+The standard installation and activation path is the official `dccmcp` CLI.
+Install it from the [DCC-MCP CLI distribution](https://github.com/dcc-mcp/dcc-mcp-cli),
+then install and load this adapter through the catalog:
+
+```sh
+dccmcp marketplace search --query dcc-mcp-autocad
+dccmcp marketplace install dcc-mcp-autocad --reload
+dccmcp load-skill autocad --dcc-type autocad
+```
+
+The Python commands below are a host-side supplement for a Python-only
+environment that does not use the shared CLI. They install the adapter runtime
+but do not register it in the CLI catalog.
 
 The adapter installs no host plug-in. Verification is read-only.
 

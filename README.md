@@ -49,7 +49,56 @@ and are **declared** by `get_status` rather than failing silently:
 - **no window handle** — UI targeting is unavailable
 - **no interactive selection** — pass typed entity arguments instead
 
-## Install
+## Install and enable
+
+The DCC-MCP CLI is the standard installation and activation path. Install the
+official `dccmcp` executable from the
+[DCC-MCP CLI distribution](https://github.com/dcc-mcp/dcc-mcp-cli). Older
+installations may provide `dcc-mcp-cli` as a compatibility alias; use the same
+arguments with whichever name is available. Review the installer before
+running it, then confirm the executable:
+
+```sh
+curl -fL https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-cli/main/scripts/install-cli.sh -o install-cli.sh
+cat install-cli.sh
+sh ./install-cli.sh
+dccmcp --version
+```
+
+```powershell
+Invoke-WebRequest https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-cli/main/scripts/install-cli.ps1 -OutFile .\install-cli.ps1
+Get-Content -Raw .\install-cli.ps1
+& .\install-cli.ps1
+dccmcp --version
+```
+
+Windows users can also use `winget install --id DccMcp.DccMcpCli --exact`;
+macOS users can use `brew tap dcc-mcp/tap && brew install dccmcp`. See the CLI
+repository for release assets and platform details.
+
+Install the adapter from the catalog, then load its skill into the running
+adapter:
+
+```sh
+dccmcp marketplace search --query dcc-mcp-autocad
+dccmcp marketplace install dcc-mcp-autocad --reload
+dccmcp load-skill autocad --dcc-type autocad
+```
+
+Check that discovery exposes the typed AutoCAD tools:
+
+```sh
+dccmcp list --dcc-type autocad
+dccmcp search --query "autocad drawing" --dcc-type autocad
+dccmcp describe <tool_slug>
+```
+
+### Host-side supplement
+
+For a Python-only environment that does not use the shared CLI, the wheel and
+the doctor remain supplements. They install and verify the adapter runtime but
+do not register it in the CLI catalog. On Windows, add the optional `windows`
+extra for the interactive COM transport:
 
 ```bash
 pip install dcc-mcp-autocad
@@ -57,12 +106,15 @@ pip install dcc-mcp-autocad
 pip install "dcc-mcp-autocad[windows]"
 ```
 
-Verify the host:
+Verify the host directly:
 
 ```bash
 dcc-mcp-autocad-doctor doctor --json
 dcc-mcp-autocad-doctor verify --json --transport accoreconsole
 ```
+
+See [install.md](install.md) for transport selection, host discovery, and the
+deny-by-default drawing workspace rules.
 
 **Working with drawings you already have:** the adapter is deny-by-default — a
 path is accepted only when it normalizes to a path inside the configured
