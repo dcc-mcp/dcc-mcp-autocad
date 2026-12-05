@@ -27,7 +27,7 @@ from .compat import (
     unsupported_reason,
 )
 
-MIN_CORE_VERSION = "0.20.36"
+MIN_CORE_VERSION = "0.22.2"
 INSTALL_SOP_REPORT_SCHEMA_VERSION = 1
 INSTALL_GUIDE_URL = "https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-autocad/main/install.md"
 
