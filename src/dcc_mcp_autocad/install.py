@@ -61,7 +61,7 @@ _HOST_EVIDENCE_HOW = (
 
 def _parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        description="Verify the AutoCAD runtime; no host plug-in is installed."
+        description="DCC Buddy for AutoCAD — verify the runtime without installing a plug-in."
     )
     parser.add_argument("operation", nargs="?", choices=("doctor", "verify"), default="doctor")
     parser.add_argument("--json", action="store_true", help="Emit the stable JSON contract.")

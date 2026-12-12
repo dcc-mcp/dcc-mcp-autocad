@@ -107,7 +107,7 @@ def start_server(
         server.register_builtin_actions()
         server.start()
         _server = server
-        logger.info("AutoCAD MCP server started")
+        logger.info("DCC Buddy for AutoCAD MCP server started")
     return _server
 
 

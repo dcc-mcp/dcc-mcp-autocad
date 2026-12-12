@@ -1,4 +1,12 @@
-# Installing dcc-mcp-autocad
+# Install DCC Buddy for AutoCAD
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-autocad-icon-dark.svg">
+    <img src="docs/assets/dcc-buddy-autocad-icon.svg" width="32" height="32" alt="" align="middle">
+  </picture>
+  <code>dcc-mcp-autocad</code>
+</p>
 
 The adapter installs no host plug-in. Verification is read-only.
 

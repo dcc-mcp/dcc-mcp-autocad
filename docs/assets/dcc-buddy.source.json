@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "source": "dcc-mcp/artwork",
+  "revision": "93d5f7b55ddb6877c1e3857d3e64252e6b17d667",
+  "parent": "0.2.0-rc.1",
+  "host": "autocad",
+  "product": "DCC Buddy for AutoCAD",
+  "manifest": "studio/adapters/manifest.json",
+  "manifestSha256": "29e3a18cd433cdf2c53e8a2fc39cbd134d61b2cbda1989c59490e35a804f4e74",
+  "status": "candidate",
+  "signoff": "pending",
+  "usage": {
+    "readmes": [
+      "README.md"
+    ],
+    "installation": "install.md",
+    "wheel": "dcc_mcp_autocad/artwork",
+    "colors": "unchanged",
+    "minimumWidth": {
+      "lockup": 480,
+      "icon": 16
+    }
+  },
+  "files": [
+    {
+      "source": "studio/adapters/autocad/lockup-light.svg",
+      "path": "docs/assets/dcc-buddy-autocad.svg",
+      "sha256": "77214047cc33bfdd7a10f77438781c5db2af7104fbb63b28002d48dd04a187de"
+    },
+    {
+      "source": "studio/adapters/autocad/lockup-dark.svg",
+      "path": "docs/assets/dcc-buddy-autocad-dark.svg",
+      "sha256": "19325f55236f6747092d3f8b407ba8d4fc1f12deb28f78e4bf697e5d2a82916d"
+    },
+    {
+      "source": "studio/adapters/autocad/icon-light.svg",
+      "path": "docs/assets/dcc-buddy-autocad-icon.svg",
+      "sha256": "c6a8735663cc5c33b7df726fa8e89235f7d2020add41fa9e1c7f429e5082df42"
+    },
+    {
+      "source": "studio/adapters/autocad/icon-dark.svg",
+      "path": "docs/assets/dcc-buddy-autocad-icon-dark.svg",
+      "sha256": "99252af88ef03ff3f5abb3069fd670d4e4f7cc2ec63fdc45a9d1e05f26efe42f"
+    }
+  ]
+}

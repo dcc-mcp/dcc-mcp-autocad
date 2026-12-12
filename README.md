@@ -1,4 +1,11 @@
-# dcc-mcp-autocad
+# DCC Buddy for AutoCAD
+
+<picture>
+  <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-autocad-icon-dark.svg" width="32" height="32">
+  <source media="(max-width: 540px)" srcset="docs/assets/dcc-buddy-autocad-icon.svg" width="32" height="32">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-autocad-dark.svg">
+  <img src="docs/assets/dcc-buddy-autocad.svg" alt="DCC Buddy for AutoCAD" width="600">
+</picture>
 
 AutoCAD adapter for the [DCC Model Context Protocol](https://github.com/dcc-mcp/dcc-mcp-core)
 ecosystem — typed DWG automation for agents, portable-first.
@@ -50,6 +57,14 @@ and are **declared** by `get_status` rather than failing silently:
 - **no interactive selection** — pass typed entity arguments instead
 
 ## Install
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-autocad-icon-dark.svg">
+    <img src="docs/assets/dcc-buddy-autocad-icon.svg" width="32" height="32" alt="" align="middle">
+  </picture>
+  The <a href="install.md">installation guide</a> covers the service and its read-only doctor. No AutoCAD plug-in is installed.
+</p>
 
 ```bash
 pip install dcc-mcp-autocad
