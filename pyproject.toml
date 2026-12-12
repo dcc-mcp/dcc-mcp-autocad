@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "dcc-mcp-autocad"
 version = "0.1.4"
-description = "Portable-first AutoCAD automation for the DCC Model Context Protocol"
+description = "DCC Buddy for AutoCAD — Portable DWG inspection and editing with optional AutoCAD transports"
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
@@ -39,12 +39,16 @@ autocad = "dcc_mcp_autocad:AutoCadMcpServer"
 packages = ["src/dcc_mcp_autocad"]
 artifacts = ["src/dcc_mcp_autocad/skills/**"]
 
+[tool.hatch.build.targets.wheel.force-include]
+"docs/assets" = "dcc_mcp_autocad/artwork"
+
 [tool.hatch.build.targets.sdist]
 include = [
   "src/dcc_mcp_autocad",
   "tests",
   "README.md",
   "install.md",
+  "docs/assets",
   "LICENSE",
 ]
 

@@ -1,4 +1,11 @@
-# dcc-mcp-autocad
+# DCC Buddy for AutoCAD
+
+<picture>
+  <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/autocad/icon-dark.svg" width="32" height="32">
+  <source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/autocad/icon-light.svg" width="32" height="32">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/autocad/lockup-dark.svg">
+  <img src="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/autocad/lockup-light.svg" alt="DCC Buddy for AutoCAD" width="600">
+</picture>
 
 AutoCAD adapter for the [DCC Model Context Protocol](https://github.com/dcc-mcp/dcc-mcp-core)
 ecosystem — typed DWG automation for agents, portable-first.
@@ -50,6 +57,14 @@ and are **declared** by `get_status` rather than failing silently:
 - **no interactive selection** — pass typed entity arguments instead
 
 ## Install
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/autocad/icon-dark.svg">
+    <img src="https://raw.githubusercontent.com/dcc-mcp/artwork/93d5f7b55ddb6877c1e3857d3e64252e6b17d667/studio/adapters/autocad/icon-light.svg" width="32" height="32" alt="" align="middle">
+  </picture>
+  The <a href="install.md">installation guide</a> covers the service and its read-only doctor. No AutoCAD plug-in is installed.
+</p>
 
 ```bash
 pip install dcc-mcp-autocad
