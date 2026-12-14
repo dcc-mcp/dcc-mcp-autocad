@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.2.0](https://github.com/dcc-mcp/dcc-mcp-autocad/compare/v0.1.4...v0.2.0) (2026-12-12)
+
+
+### Features
+
+* refresh DCC Buddy branding for AutoCAD ([47cb6bb](https://github.com/dcc-mcp/dcc-mcp-autocad/commit/47cb6bbb9ac53498fa6d9144b46e1ed04f4d8caf))
+* refresh DCC Buddy branding for AutoCAD ([08f86e6](https://github.com/dcc-mcp/dcc-mcp-autocad/commit/08f86e6afff28287fd4eaaacc35edd0545b030c2))
+
+
+### Documentation
+
+* pin published package images to the artwork revision ([8ccd604](https://github.com/dcc-mcp/dcc-mcp-autocad/commit/8ccd604c4065b2047c7b88ffb804ff096152eaab))
+* regenerate the DCC Buddy host matrix pointer ([72da099](https://github.com/dcc-mcp/dcc-mcp-autocad/commit/72da09929513d5249916134fc77717798d9bc859))
+* regenerate the DCC Buddy host matrix pointer ([0388668](https://github.com/dcc-mcp/dcc-mcp-autocad/commit/0388668f37fc0ac0b14470fc634f4128120c7667))
+
 ## [0.1.4](https://github.com/dcc-mcp/dcc-mcp-autocad/compare/v0.1.3...v0.1.4) (2026-12-05)
 
 
