@@ -105,10 +105,13 @@ dccmcp load-skill autocad-drawings --dcc-type autocad
 Check that discovery exposes the typed AutoCAD tools:
 
 ```sh
-dccmcp list --dcc-type autocad
+dccmcp list
 dccmcp search --query "autocad drawing" --dcc-type autocad
 dccmcp describe <tool_slug>
 ```
+
+`dccmcp list` enumerates live instances; the AutoCAD tools appear once the
+adapter process above is registered.
 
 ### Host-side supplement
 
