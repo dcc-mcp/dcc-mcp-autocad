@@ -80,6 +80,10 @@ Get-Content -Raw .\install-cli.ps1
 dccmcp --version
 ```
 
+If the shell installer places `dccmcp` outside `PATH`, add its install
+directory to `PATH` (or open a new terminal on Windows after the PowerShell
+installer) before running the version checks above.
+
 Windows users can also use `winget install --id DccMcp.DccMcpCli --exact`;
 macOS users can use `brew tap dcc-mcp/tap && brew install dccmcp`. See the CLI
 repository for release assets and platform details.
