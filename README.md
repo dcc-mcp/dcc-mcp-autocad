@@ -84,13 +84,22 @@ Windows users can also use `winget install --id DccMcp.DccMcpCli --exact`;
 macOS users can use `brew tap dcc-mcp/tap && brew install dccmcp`. See the CLI
 repository for release assets and platform details.
 
-Install the adapter from the catalog, then load its skill into the running
-adapter:
+Install the adapter from the catalog, then start the standalone adapter
+process. Installation alone does not create a live instance — the process must
+stay running so its sidecar self-registers:
 
 ```sh
-dccmcp marketplace search --query dcc-mcp-autocad
-dccmcp marketplace install dcc-mcp-autocad --reload
-dccmcp load-skill autocad --dcc-type autocad
+dccmcp install --dcc-type autocad --execute
+dcc-mcp-autocad &
+```
+
+On Windows PowerShell, start the process with
+`Start-Process dcc-mcp-autocad` instead of the trailing `&`. Wait until the
+instance is ready, then load the bundled `autocad-drawings` skill:
+
+```sh
+dccmcp wait-ready --dcc-type autocad
+dccmcp load-skill autocad-drawings --dcc-type autocad
 ```
 
 Check that discovery exposes the typed AutoCAD tools:

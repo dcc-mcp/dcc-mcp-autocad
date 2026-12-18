@@ -10,12 +10,25 @@
 
 The standard installation and activation path is the official `dccmcp` CLI.
 Install it from the [DCC-MCP CLI distribution](https://github.com/dcc-mcp/dcc-mcp-cli),
-then install and load this adapter through the catalog:
+then install the adapter from the catalog:
 
 ```sh
-dccmcp marketplace search --query dcc-mcp-autocad
-dccmcp marketplace install dcc-mcp-autocad --reload
-dccmcp load-skill autocad --dcc-type autocad
+dccmcp install --dcc-type autocad --execute
+```
+
+Installation alone does not create a live instance. Start the standalone
+adapter process and keep it running so its sidecar self-registers:
+
+```sh
+dcc-mcp-autocad &
+```
+
+On Windows PowerShell, use `Start-Process dcc-mcp-autocad` instead of the
+trailing `&`. Once the instance is up, load the bundled skill:
+
+```sh
+dccmcp wait-ready --dcc-type autocad
+dccmcp load-skill autocad-drawings --dcc-type autocad
 ```
 
 The Python commands below are a host-side supplement for a Python-only
