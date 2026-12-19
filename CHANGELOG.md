@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.2.1](https://github.com/dcc-mcp/dcc-mcp-autocad/compare/v0.2.0...v0.2.1) (2026-12-18)
+
+
+### Documentation
+
+* clarify AutoCAD plotting availability ([100ee9d](https://github.com/dcc-mcp/dcc-mcp-autocad/commit/100ee9d3a9e3350977ded67ee8edc982e2206ede))
+* clarify PATH setup before CLI version check ([d721c50](https://github.com/dcc-mcp/dcc-mcp-autocad/commit/d721c50b839a128ce11dbd6fb976b17eb8c5aaa1))
+* correct CLI install and activation commands ([3fac640](https://github.com/dcc-mcp/dcc-mcp-autocad/commit/3fac640d5017c8856b64feaf6fc959f238ae2528))
+* drop unsupported dccmcp list flag ([66da38b](https://github.com/dcc-mcp/dcc-mcp-autocad/commit/66da38bf88c74ba2865448694072dd0f66c5de62))
+* standardize CLI install and Core baseline ([bb72f27](https://github.com/dcc-mcp/dcc-mcp-autocad/commit/bb72f2753a654c8855589e165a1faf5f9fce49fd))
+
 ## [0.2.0](https://github.com/dcc-mcp/dcc-mcp-autocad/compare/v0.1.4...v0.2.0) (2026-12-12)
 
 
