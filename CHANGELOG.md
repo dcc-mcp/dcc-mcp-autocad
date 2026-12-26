@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.2](https://github.com/dcc-mcp/dcc-mcp-autocad/compare/v0.2.1...v0.2.2) (2026-12-26)
+
+
+### Documentation
+
+* refresh the generated DCC Buddy host matrix pointer ([18c52e5](https://github.com/dcc-mcp/dcc-mcp-autocad/commit/18c52e5623fc61c550fc690f6fbba6d78741c6aa))
+* refresh the generated DCC Buddy host matrix pointer ([a31113e](https://github.com/dcc-mcp/dcc-mcp-autocad/commit/a31113eb5276788f1db1df37f128df0e50ffc5c6))
+
 ## [0.2.1](https://github.com/dcc-mcp/dcc-mcp-autocad/compare/v0.2.0...v0.2.1) (2026-12-18)
 
 
